@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff3f7"><meta name="description" content="A little magical birthday world made especially for Tabi, with love from Ahsan.">
+  <title>Tabi's Magical Birthday World ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span><span>✧</span><span>♡</span></div>
+  <header class="topbar"><a class="brand" href="#home">♡ <span>Tabi's little world</span></a><button class="music-pill" id="musicToggle" aria-label="Play or pause music"><span class="equalizer">♫</span><span id="musicLabel">Play our song</span></button></header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div><div class="eyebrow"><span></span> A LITTLE WORLD MADE JUST FOR YOU <span></span></div>
+      <p class="script intro-script">For someone truly special</p>
+      <h1>Someone made this<br><em>little world</em> just for you<span class="pink"> ♡</span></h1>
+      <p class="hero-copy">A tiny collection of smiles, memories, wishes and all the lovely things that deserve to be celebrated.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#journey">Open your surprise <span>↗</span></a><button class="btn btn-ghost" id="heroMusic">Listen to our song ♫</button></div>
+      <div class="hero-photo-wrap"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-photo"><img src="assets/photos/tabi-01.webp" alt="Tabi in a golden outfit"></div><span class="photo-sticker sticker-one">made with love ♡</span><span class="photo-sticker sticker-two">✨</span></div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="countdown-band section" id="journey"><div class="section-kicker">A MOMENT WORTH CELEBRATING</div><h2>Something wonderful is almost here<span class="pink">.</span></h2><p class="muted" id="countdownMessage">The sweetest moment is getting closer...</p>
+      <div class="countdown" id="countdown"><div><strong id="days">00</strong><small>Days</small></div><b>:</b><div><strong id="hours">00</strong><small>Hours</small></div><b>:</b><div><strong id="minutes">00</strong><small>Minutes</small></div><b>:</b><div><strong id="seconds">00</strong><small>Seconds</small></div></div>
+      <div class="birthday-banner hidden" id="birthdayBanner"><span>✧</span><strong>HAPPY BIRTHDAY, TABI!</strong><span>♡</span><p>May your day be as lovely as the joy you bring.</p></div>
+    </section>
+
+    <section class="letter-section section" id="letter"><div class="section-kicker">A NOTE FROM THE HEART</div><h2>A little letter, <em>just for you</em></h2><p class="muted">Some feelings deserve more than a simple birthday wish.</p>
+      <div class="letter-card"><div class="letter-top"><span>✿</span><span>OPEN WHEN YOU'RE READY</span><span>✿</span></div><div class="letter-seal">♡</div><div class="letter-content"><p class="script dear">Dear Tabi,</p><p>Today is all about celebrating you — the person you are, the little things that make you unique, and the happiness you deserve in every season of life.</p><p>I hope this new year brings you countless reasons to smile, courage for every dream you carry, peace on difficult days, and people who remind you how special you are.</p><p>Never forget that you deserve kindness, beautiful moments, genuine laughter and all the good things life has to offer. I hope you keep shining in your own way and never stop being wonderfully you.</p><p>So here's a little world made with care, a few memories, a song, and a whole lot of birthday wishes — just to make you smile today.</p><p class="script signoff">With warmest wishes,<br>Ahsan ♡</p></div><div class="letter-footer">A LITTLE REMINDER: YOU ARE ONE OF A KIND</div></div>
+    </section>
+
+    <section class="gallery-section section" id="memories"><div class="section-kicker">LITTLE MOMENTS, LOVELY MEMORIES</div><h2>A gallery full of <em>you</em></h2><p class="muted">A few snapshots to make this little world feel a little more yours.</p>
+      <div class="gallery-grid">
+        <button class="photo-card photo-tall" data-photo="0"><img src="assets/photos/tabi-01.webp" alt="Tabi in a golden traditional outfit"><span class="photo-caption">A golden kind of glow ✨</span></button>
+        <button class="photo-card" data-photo="1"><img src="assets/photos/tabi-02.webp" alt="Tabi wearing maroon"><span class="photo-caption">Elegance in every little detail ♡</span></button>
+        <button class="photo-card" data-photo="3"><img src="assets/photos/tabi-04.webp" alt="Tabi outdoors"><span class="photo-caption">A soft little moment</span></button>
+        <button class="photo-card" data-photo="2"><img src="assets/photos/tabi-03.webp" alt="Tabi in a maroon outfit"><span class="photo-caption">Simply, beautifully you</span></button>
+        <button class="photo-card photo-wide" data-photo="4"><img src="assets/photos/tabi-05.webp" alt="Tabi in a golden dupatta"><span class="photo-caption">A memory to keep close 🌷</span></button>
+      </div>
+      <p class="gallery-note">Tap any picture to see it a little closer.</p>
+    </section>
+
+    <section class="reasons-section section" id="reasons"><div class="section-kicker">15 LITTLE REMINDERS</div><h2>15 reasons why you're <em>so special</em></h2><p class="muted">Open each little gift to reveal a reason. One for every lovely part of you.</p>
+      <div class="reasons-grid" id="reasonsGrid"></div><p class="reasons-foot">A little reminder, whenever you need one. ♡</p>
+    </section>
+
+    <section class="cake-section section" id="cake"><div class="section-kicker">MAKE A WISH</div><h2>One wish, a thousand <em>possibilities</em></h2><p class="muted">Close your eyes, make a wish, then tap to blow out the candles.</p>
+      <div class="cake-stage"><div class="cake-sparkle s1">✦</div><div class="cake-sparkle s2">✧</div><div class="cake-sparkle s3">♡</div><div class="candles" id="candles"><span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span></div><div class="cake"><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div><div class="cake-decor">♡　✿　♡</div></div></div>
+      <button class="btn btn-primary" id="blowCandles">Blow out the candles ✨</button><p class="wish-message" id="wishMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="secret-section section" id="secret"><div class="section-kicker">A LITTLE SECRET FOR YOU</div><h2>There's one more <em>surprise...</em></h2><p class="muted">A tiny locked gift, waiting for the right little secret code.</p>
+      <div class="secret-card"><div class="gift-icon">🎁</div><div class="lock-title">A secret video, just for Tabi</div><p>Enter the four-digit code to open your surprise.</p><form id="pinForm"><div class="pin-wrap"><input id="pinInput" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="••••" aria-label="Four digit PIN" autocomplete="off"><button class="btn btn-primary" type="submit">Unlock ♡</button></div></form><p class="pin-error" id="pinError" aria-live="polite"></p><p class="privacy-note">This is a playful surprise gate, not secure password protection.</p><div class="video-unlocked hidden" id="videoUnlocked"><p class="script">A little surprise from the heart ♡</p><video id="secretVideo" controls playsinline preload="metadata"><source src="assets/video/secret-surprise.mp4" type="video/mp4">Your browser does not support this video.</video></div></div>
+    </section>
+
+    <section class="final-section section" id="final"><div class="final-stars">✦　♡　✧　✦</div><p class="script">And before you go...</p><h2>May life always give you<br><em>reasons to smile.</em></h2><p>Keep dreaming, keep growing, keep shining.<br>You deserve a year filled with beautiful surprises.</p><div class="final-name">Happy Birthday, Tabi <span>♡</span></div><div class="signature">Made with love by Ahsan</div><button class="btn btn-ghost" id="downloadCard">Save your birthday wish ↓</button></section>
+  </main>
+  <footer>Made with ♡, a little sparkle, and lots of birthday wishes. <span>— Ahsan</span></footer>
+
+  <audio id="backgroundMusic" src="assets/audio/zulfein.mp3" preload="metadata" loop></audio>
+  <div class="music-dock" id="musicDock"><button id="dockPlay" aria-label="Play or pause music">▶</button><div class="track-info"><strong>Zulfein</strong><small>Mehul Mahesh · Birthday soundtrack</small></div><div class="music-bars"><i></i><i></i><i></i><i></i></div><button class="dock-close" id="dockClose" aria-label="Hide music player">×</button></div>
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button id="lightboxClose" aria-label="Close photo">×</button><button id="lightboxPrev" aria-label="Previous photo">‹</button><img id="lightboxImage" alt="Tabi memory"><button id="lightboxNext" aria-label="Next photo">›</button><p id="lightboxCaption"></p></div>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body></html>
